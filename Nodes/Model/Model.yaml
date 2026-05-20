@@ -1,0 +1,18 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: NIivel 1
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: NIivel 2
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: PH 1
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: PH 2
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: PUMP
+  Type: BaseDataVariableType
+  DataType: Float
